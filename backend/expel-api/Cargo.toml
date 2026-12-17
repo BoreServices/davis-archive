@@ -1,0 +1,12 @@
+[package]
+name = "expel-api"
+version = "0.1.0"
+edition = "2021"
+
+# Copy of the service that runs on the bot host. The status endpoints in
+# src/status.rs are the addition needed by the /status dashboard.
+[dependencies]
+axum = "0.6.20"
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json"] }

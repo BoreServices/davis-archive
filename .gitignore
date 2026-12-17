@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+shots
+.refs
+refs/
+shots-*/
+backend/expel-api/target/
+backend/expel-api/state.json
